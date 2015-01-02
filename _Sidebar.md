@@ -1,3 +1,3 @@
 # Tutorials
 
-[Installation Guide](github.com/install)
+[Installation Guide](tutorials_installation_guide)
