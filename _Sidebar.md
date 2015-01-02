@@ -1,3 +1,3 @@
 # Tutorials
 
-[Installation Guide](tutorials_installation_guide)
+[Installation Guide](tutorials/installation_guide)
