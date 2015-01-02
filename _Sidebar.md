@@ -7,4 +7,3 @@
 [Play Store Setup](tutorials-play-store-setup) (TBD)
 ---
 [Products and Subscriptions](tutorials-products-and-subscriptions) (TBD)
----
