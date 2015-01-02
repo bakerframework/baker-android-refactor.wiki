@@ -1,9 +1,9 @@
 # Tutorials
 
-[Installation Guide](Tutorial----Installation-Guide)
+[Installation Guide](Tutorial---Installation-Guide)
 
-[Customization](Tutorial----Customization)
+[Customization](Tutorial---Customization)
 
-[Play Store Setup](Tutorial----Play-Store-Setup) (TBD)
+[Play Store Setup](Tutorial---Play-Store-Setup) (TBD)
 
-[Products and Subscriptions](Tutorial----Products-and-Subscriptions) (TBD)
+[Products and Subscriptions](Tutorial---Products-and-Subscriptions) (TBD)
