@@ -2,7 +2,7 @@
 
 [Installation Guide](tutorials-installation-guide)
 
-[Customization](tutorials-customization)
+[Customization](Tutorial----Customization)
 
 [Play Store Setup](tutorials-play-store-setup) (TBD)
 
