@@ -1,4 +1,3 @@
 # Baker Android Wiki
 
-## Tutorials
-* [Installation Guide](github.com/install)
+All wiki content can be accessed from the sidebar.
