@@ -1,4 +1,3 @@
-# Tutorial - Customization
 * Most configuration options can be found in `Baker/src/main/res/values/strings.xml`
 * Features can be enabled/disabled in `Baker/src/main/res/values/booleans.xml`
 * Google Analytics can be configured in `Baker/src/main/res/values/ga_settings_.xml`
