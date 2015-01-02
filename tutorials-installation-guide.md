@@ -1,4 +1,4 @@
-## 1: Install dependencies
+# Tutorial - Installation Guide
 * Install [Github Client](https://mac.github.com/) or [git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * Download and install [Android Studio](http://developer.android.com/sdk/index.html)
 * Open Android SDK Manager and install the following dependencies:
@@ -14,7 +14,9 @@
     Extras > Google Play Billing Library
     Extras > Google Play Licensing Library
 
+
 ## 2: Install Baker Android
+
 * Open [Github Client](https://mac.github.com/) and clone the [baker-android-refactor repository](https://github.com/bakerframework/baker-android-refactor)
 * Open [Android Studio](http://developer.android.com/sdk/index.html) and choose "File" > "Import Project"
 * Choose the directory where the baker-android-refactor repository is located.
