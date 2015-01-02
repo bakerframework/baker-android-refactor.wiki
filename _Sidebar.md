@@ -1,6 +1,6 @@
 # Tutorials
 
-[Installation Guide](tutorials-installation-guide)
+### [Installation Guide](tutorials-installation-guide)
 ---
 [Customization](tutorials-customization)
 ---
